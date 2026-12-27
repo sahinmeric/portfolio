@@ -605,31 +605,31 @@ export const DATA = {
       image: "/react_movie_db.gif",
       video: "",
     },
-    {
-      title: "Invoicing App",
-      href: "https://github.com/sahinmeric/django_project",
-      dates: "2024",
-      active: true,
-      description:
-        "A robust full-stack application designed to efficiently handle CRUD operations.",
-      technologies: [
-        "React",
-        "Typescript",
-        "Material UI",
-        "Python",
-        "Django",
-        "SQL Server",
-      ],
-      links: [
-        {
-          type: "Source",
-          href: "https://github.com/sahinmeric/django_project",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/noimage.png",
-      video: "",
-    },
+    // {
+    //   title: "Invoicing App",
+    //   href: "https://github.com/sahinmeric/django_project",
+    //   dates: "2024",
+    //   active: true,
+    //   description:
+    //     "A robust full-stack application designed to efficiently handle CRUD operations.",
+    //   technologies: [
+    //     "React",
+    //     "Typescript",
+    //     "Material UI",
+    //     "Python",
+    //     "Django",
+    //     "SQL Server",
+    //   ],
+    //   links: [
+    //     {
+    //       type: "Source",
+    //       href: "https://github.com/sahinmeric/django_project",
+    //       icon: <Icons.github className="size-3" />,
+    //     },
+    //   ],
+    //   image: "/noimage.png",
+    //   video: "",
+    // },
     {
       title: "CRM app",
       href: "https://github.com/sahinmeric/konecta-crm-app",
@@ -663,24 +663,24 @@ export const DATA = {
       image: "/crm_app.gif",
       video: "",
     },
-    {
-      title: "POKE Api",
-      href: "https://github.com/sahinmeric/pokeAPI",
-      dates: "2024",
-      active: true,
-      description:
-        "This project is a simple Node.js-based API built using the NestJS framework. It connects to the PokéAPI to fetch data about Pokémon, such as their names, types, and translated type names.",
-      technologies: ["Node.js", "NestJS"],
-      links: [
-        {
-          type: "Source",
-          href: "https://github.com/sahinmeric/pokeAPI",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/noimage.png",
-      video: "",
-    },
+    // {
+    //   title: "POKE Api",
+    //   href: "https://github.com/sahinmeric/pokeAPI",
+    //   dates: "2024",
+    //   active: true,
+    //   description:
+    //     "This project is a simple Node.js-based API built using the NestJS framework. It connects to the PokéAPI to fetch data about Pokémon, such as their names, types, and translated type names.",
+    //   technologies: ["Node.js", "NestJS"],
+    //   links: [
+    //     {
+    //       type: "Source",
+    //       href: "https://github.com/sahinmeric/pokeAPI",
+    //       icon: <Icons.github className="size-3" />,
+    //     },
+    //   ],
+    //   image: "/noimage.png",
+    //   video: "",
+    // },
     {
       title: "PYME Registration",
       href: "https://github.com/sahinmeric/register_page",
