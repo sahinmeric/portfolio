@@ -5,10 +5,11 @@ export const DATA = {
   name: "Şahin Meriç",
   initials: "SM",
   url: "https://sahinmeric.com",
-  location: "Bogotá, CO",
-  locationLink: "https://www.google.com/maps/place/bogota",
+  role: "Full-Stack Developer",
+  location: "Frankfurt, Germany",
+  locationLink: "https://www.google.com/maps/place/frankfurt",
   description:
-    "I'm a Full-Stack Developer with 4+ years of experience building scalable, user-friendly web apps using React, TypeScript, Node.js, and Python. I focus on writing clean, efficient code and creating intuitive digital experiences that help businesses grow. Currently building Lingora, a German A1 course app, and Alerta, an IoT door-security system.",
+    "Full-stack developer with 4+ years of experience building web apps with React, TypeScript and Python. Currently building Lingora, a German A1 course app, and Alerta, an IoT door-security system.",
   summary: "",
   avatarUrl: "/me2.webp",
   hardSkills: {

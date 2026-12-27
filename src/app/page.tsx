@@ -1,6 +1,5 @@
 import { HackathonCard } from "@/components/certificationCard";
 import BlurFade from "@/components/magicui/blur-fade";
-import BlurFadeText from "@/components/magicui/blur-fade-text";
 import { ProjectCard } from "@/components/projectCard";
 import { ResumeCard } from "@/components/resumeCard";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
@@ -14,29 +13,40 @@ export default function Page() {
   return (
     <main className="flex flex-col min-h-[100dvh] space-y-10">
       <section id="hero">
-        <div className="mx-auto w-full max-w-2xl space-y-8">
-          <div className="gap-2 flex justify-between">
-            <div className="flex-col flex flex-1 space-y-1.5">
-              <BlurFadeText
-                delay={BLUR_FADE_DELAY}
-                className="text-3xl font-bold tracking-tighter sm:text-5xl xl:text-6xl/none"
-                yOffset={8}
-                text={`Hello, I'm ${DATA.name.split(" ")[0]} 👋`}
-              />
-              <BlurFadeText
-                className="max-w-[600px] md:text-xl"
-                delay={BLUR_FADE_DELAY}
-                text={DATA.description}
-              />
+        <BlurFade delay={BLUR_FADE_DELAY} className="mx-auto w-full max-w-2xl">
+          <div className="flex items-center gap-4">
+            <Avatar className="size-16 border">
+              <AvatarImage alt={DATA.name} src={DATA.avatarUrl} />
+              <AvatarFallback>{DATA.initials}</AvatarFallback>
+            </Avatar>
+            <div>
+              <h1 className="text-2xl font-bold tracking-tight">{DATA.name}</h1>
+              <p className="text-muted-foreground">
+                {DATA.role} · {DATA.location}
+              </p>
             </div>
-            <BlurFade delay={BLUR_FADE_DELAY}>
-              <Avatar className="size-28 border">
-                <AvatarImage alt={DATA.name} src={DATA.avatarUrl} />
-                <AvatarFallback>{DATA.initials}</AvatarFallback>
-              </Avatar>
-            </BlurFade>
           </div>
-        </div>
+          <p className="mt-4 leading-relaxed">{DATA.description}</p>
+          <p className="mt-3 text-sm text-muted-foreground">
+            {[
+              DATA.contact.social.GitHub,
+              DATA.contact.social.LinkedIn,
+              { name: "Email", url: DATA.contact.social.email.url },
+            ].map((link, i) => (
+              <span key={link.name}>
+                {i > 0 && " · "}
+                <a
+                  href={link.url}
+                  target={link.url.startsWith("http") ? "_blank" : undefined}
+                  rel="noopener noreferrer"
+                  className="underline-offset-4 hover:text-foreground hover:underline"
+                >
+                  {link.name}
+                </a>
+              </span>
+            ))}
+          </p>
+        </BlurFade>
       </section>
       <section id="work">
         <div className="flex min-h-0 flex-col gap-y-3">
