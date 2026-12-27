@@ -114,10 +114,16 @@ export const DATA = {
 
         navbar: true,
       },
+      Phone: {
+        name: "Phone",
+        url: "tel:+4915231802165",
+        icon: Icons.phone,
+        navbar: true,
+      },
 
       WhatsApp: {
         name: "Whatsapp",
-        url: "https://wa.me/4915231802165",
+        url: "https://wa.me/+573027810863",
         icon: Icons.whatsapp,
         navbar: true,
       },
