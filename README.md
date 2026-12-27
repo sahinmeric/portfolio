@@ -4,17 +4,17 @@ A modern, responsive portfolio website built with Next.js, TypeScript, and Tailw
 
 ## 🚀 Tech Stack
 
-- **Framework:** Next.js 14 (App Router)
+- **Framework:** Next.js 15 (App Router), React 19
 - **Language:** TypeScript
 - **Styling:** Tailwind CSS, shadcn/ui
 - **Animations:** Framer Motion
 - **UI Components:** Radix UI primitives
-- **Form Handling:** Formspree
-- **Deployment:** Vercel (recommended)
+- **Form Handling:** Formspree, with Cloudflare Turnstile CAPTCHA
+- **Deployment:** Netlify
 
 ## 📋 Prerequisites
 
-- Node.js 18.x or higher
+- Node.js 18.18 or higher
 - npm or yarn package manager
 
 ## 🛠️ Installation
@@ -86,12 +86,9 @@ Create new components in `src/components/` and import them in `src/app/page.tsx`
 
 ## 🚀 Deployment
 
-### Vercel (Recommended)
+### Netlify
 
-1. Push your code to GitHub
-2. Import project in [Vercel](https://vercel.com)
-3. Configure environment variables
-4. Deploy
+The live site is deployed on [Netlify](https://www.netlify.com): every push to `master` deploys to production, and every pull request gets a deploy preview. Set the environment variables from `.env.example` in the Netlify site settings.
 
 ### Other Platforms
 

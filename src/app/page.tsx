@@ -81,7 +81,11 @@ export default function Page() {
                 title={education.school}
                 description={education.description}
                 subtitle={education.degree}
-                period={`${education.start} - ${education.end}`}
+                period={
+                  education.start === education.end
+                    ? education.start
+                    : `${education.start} - ${education.end}`
+                }
               />
             </BlurFade>
           ))}
