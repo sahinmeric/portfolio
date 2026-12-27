@@ -354,12 +354,12 @@ export const DATA = {
       video: "",
     },
     {
-      title: "Lingora — Language Learning",
+      title: "Lingora — German A1 Course",
       href: "https://lingorav1-production.up.railway.app/",
       dates: "2026 - Present",
       active: true,
       description:
-        "A Duolingo-style language learning platform that is native-language-aware: a Spanish speaker learning German gets Spanish hints and answer options, not English. React 19 + TypeScript frontend with a Django 5 / DRF / PostgreSQL backend, token and Google OAuth auth, XP and streak progression, and a four-locale UI. Try it without signing up — the welcome flow runs real exercises. In active development.",
+        "A complete German A1 course for English speakers: 15 units, 150 lessons and 8,700 exercises across 90 exercise types, from picture, listening and dictation tasks to speaking with speech recognition, plus practice exams for every part of the A1 exam. Daily word, verb and grammar-tip cards open full case and conjugation tables. Built multilingual from the core (four interface languages, courses switched on per language), with a Claude-powered agent that proposes fixes for exercises learners report. Try it without signing up: the welcome flow runs real exercises. In active development.",
       technologies: [
         "React 19",
         "TypeScript",
@@ -373,8 +373,10 @@ export const DATA = {
         "Django 5",
         "Django REST Framework",
         "PostgreSQL",
-        "Google OAuth",
+        "Web Speech API",
+        "Anthropic Claude API",
         "Docker",
+        "GitHub Actions",
         "Railway",
       ],
       links: [
