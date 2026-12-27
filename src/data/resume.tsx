@@ -28,6 +28,10 @@ export const DATA = {
     Intermediate: [
       "Python",
       "Django",
+      "FastAPI",
+      "Next.js",
+      "Vite",
+      "Zustand",
       "Node.js",
       "Express.js",
       "Linux",
@@ -40,9 +44,12 @@ export const DATA = {
       "GitHub",
       "CI/CD",
       "JWT",
+      "Railway",
+      "Anthropic Claude API",
     ],
     Familiar: [
-      "Next.js",
+      "C++",
+      "ESP32",
       "AWS",
       "GCP",
       "Firebase",
@@ -67,7 +74,7 @@ export const DATA = {
   languages: [
     "English (C1)",
     "Spanish (C1)",
-    "German (A1, TELC)",
+    "German (A2)",
     "Turkish (Native)",
   ],
   navbar: [
@@ -449,11 +456,6 @@ export const DATA = {
       ],
       links: [
         {
-          type: "Live",
-          href: "https://demand-forecast-production-6d66.up.railway.app/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
           type: "Source",
           href: "https://github.com/sahinmeric/demand-forecast",
           icon: <Icons.github className="size-3" />,
@@ -463,7 +465,7 @@ export const DATA = {
       video: "",
     },
     {
-      title: "tic-tac-toe",
+      title: "Tic-Tac-Toe",
       href: "https://tic-tac-toe-game-df9b7.web.app/",
       dates: "2024",
       active: true,
@@ -604,7 +606,7 @@ export const DATA = {
       video: "",
     },
     {
-      title: "Invocing App",
+      title: "Invoicing App",
       href: "https://github.com/sahinmeric/django_project",
       dates: "2024",
       active: true,
@@ -670,11 +672,6 @@ export const DATA = {
         "This project is a simple Node.js-based API built using the NestJS framework. It connects to the PokéAPI to fetch data about Pokémon, such as their names, types, and translated type names.",
       technologies: ["Node.js", "NestJS"],
       links: [
-        {
-          type: "Live",
-          href: "https://pokeapi-nest.onrender.com/api/pokemon",
-          icon: <Icons.globe className="size-3" />,
-        },
         {
           type: "Source",
           href: "https://github.com/sahinmeric/pokeAPI",
