@@ -84,7 +84,7 @@ export const DATA = {
   ],
   contact: {
     email: "sahinmeric22@gmail.com",
-    tel: "+573027810863",
+    tel: "+4915231802165",
     social: {
       GitHub: {
         name: "GitHub",
@@ -117,7 +117,7 @@ export const DATA = {
 
       WhatsApp: {
         name: "Whatsapp",
-        url: "https://wa.me/+573027810863",
+        url: "https://wa.me/4915231802165",
         icon: Icons.whatsapp,
         navbar: true,
       },
