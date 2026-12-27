@@ -10,7 +10,7 @@ export const DATA = {
   description:
     "I'm a Full-Stack Developer with 4+ years of experience building scalable, user-friendly web apps using React, TypeScript, Node.js, and Python. I focus on writing clean, efficient code and creating intuitive digital experiences that help businesses grow. Currently building Lingora, a German A1 course app, and Alerta, an IoT door-security system.",
   summary: "",
-  avatarUrl: "/me2.png",
+  avatarUrl: "/me2.webp",
   hardSkills: {
     Advanced: [
       "React",
@@ -724,7 +724,7 @@ export const DATA = {
         {
           title: "Certificate",
           icon: <Icons.globe className="h-4 w-4" />,
-          href: "/certificate_certjoin.png",
+          href: "/certificate_certjoin.webp",
         },
       ],
     },
@@ -741,7 +741,7 @@ export const DATA = {
         {
           title: "Certificate",
           icon: <Icons.globe className="h-4 w-4" />,
-          href: "/coursera_cybersecurity.png",
+          href: "/coursera_cybersecurity.webp",
         },
       ],
     },
@@ -758,7 +758,7 @@ export const DATA = {
         {
           title: "Certificate",
           icon: <Icons.globe className="h-4 w-4" />,
-          href: "/udecataluna_hacking_etico.png",
+          href: "/udecataluna_hacking_etico.webp",
         },
       ],
     },
