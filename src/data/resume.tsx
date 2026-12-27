@@ -8,7 +8,7 @@ export const DATA = {
   location: "Bogotá, CO",
   locationLink: "https://www.google.com/maps/place/bogota",
   description:
-    "I'm a Full-Stack Developer with 3+ years of experience building scalable, user-friendly web apps using React, TypeScript, Node.js, and Python. I focus on writing clean, efficient code and creating intuitive digital experiences that help businesses grow.",
+    "I'm a Full-Stack Developer with 4+ years of experience building scalable, user-friendly web apps using React, TypeScript, Node.js, and Python. I focus on writing clean, efficient code and creating intuitive digital experiences that help businesses grow. Currently building Lingora, a German A1 course app, and Alerta, an IoT door-security system.",
   summary: "",
   avatarUrl: "/me2.png",
   hardSkills: {
@@ -125,15 +125,15 @@ export const DATA = {
       title: "Full-stack developer",
       logoUrl: "./vgm.jpg",
       start: "Nov 2025",
-      end: "Present",
+      end: "Oct 2026",
       description:
         "Promoted to full-stack on the same global car leasing platform:",
       tasks: [
-        "Implementing business logic and API improvements using Python/Django.",
-        "Developing full-stack features across React and Django applications.",
-        "Integrating Apollo GraphQL and improving data flow and caching.",
-        "Collaborating in code reviews, Agile ceremonies, and technical planning.",
-        "Maintaining code quality following SOLID, KISS, and DRY principles.",
+        "Implemented business logic and API improvements using Python/Django.",
+        "Developed full-stack features across React and Django applications.",
+        "Integrated Apollo GraphQL and improved data flow and caching.",
+        "Collaborated in code reviews, Agile ceremonies, and technical planning.",
+        "Maintained code quality following SOLID, KISS, and DRY principles.",
       ],
     },
     {
